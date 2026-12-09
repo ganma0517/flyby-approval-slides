@@ -1,0 +1,7 @@
+out/
+*.pptx
+*.pdf
+*.dta
+*.sav
+*.csv
+.DS_Store
